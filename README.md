@@ -6,7 +6,7 @@
 
 ## 下载使用
 
-1. 在 [Releases](https://github.com/BoqiangSemtex/IRFit/releases/latest) 下载 IRFit-2.1-windows.zip。
+1. 在 [Releases](../../releases/latest) 下载 IRFit-2.1-windows.zip。
 2. 解压后双击 IRFit.exe。需要 64 位 Windows 10 或 11，不需要安装 Python 或 Excel。
 3. 程序没有数字签名，首次打开时 Windows 可能提示“Windows 已保护你的电脑”。确认文件来自本仓库后，点“更多信息”，再点“仍要运行”。
 
