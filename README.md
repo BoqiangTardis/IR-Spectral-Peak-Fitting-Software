@@ -1,4 +1,4 @@
-# IRFit 2.1
+# IR Spectral Peak Fitting Software (IRFit 2.1)
 
 用于 Windows 的本机红外光谱峰拟合程序。粘贴或拖入光谱数据，即可自动找峰、手动调整并批量拟合。所有计算、图形和文件转换都在本机完成，数据不会上传。
 
