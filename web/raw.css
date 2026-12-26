@@ -1,0 +1,49 @@
+/* Initial workspace and controls for new experiments. */
+#start{min-height:100%;display:grid;align-items:center;padding:36px clamp(18px,5vw,86px) 60px}
+.intro{max-width:1010px;width:100%;margin:auto;color:var(--ink)}
+.intro-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:28px}
+.intro-top h1{font-size:clamp(27px,2.3vw,36px);font-weight:650;letter-spacing:-.6px;margin:6px 0 9px}
+.intro-top p{color:#54687f;line-height:1.6}
+.intro-top .eyebrow{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.6px}
+.eyebrow span{color:#8eb6b5;margin:0 6px}
+.waveMark{width:34%;max-width:336px}
+.rawCards{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:18px}
+#dropPick,.pasteCard,.how{background:white;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 6px #092b3f04}
+#dropPick{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:268px;position:relative;gap:10px;color:#617386;font-weight:400;white-space:normal;text-align:center;line-height:1.5;background:linear-gradient(150deg,#faffff,#f2fbf9)}
+#dropPick::before{position:absolute;content:"";inset:11px;border:1.6px dashed #a6cec9;border-radius:10px}
+#dropPick:hover,.dropActive #dropPick{background:#e9f8f4;border-color:#67b8a8}
+#dropPick .fileGlyph{padding:13px;border-radius:16px;background:#dff2ed;color:#087f78;margin-bottom:4px}
+#dropPick strong{font-size:18px;color:var(--ink);font-weight:600}
+#dropPick .fileBtn{display:flex;align-items:center;gap:8px;font-weight:550;color:#fff;padding:10px 18px;border-radius:8px;background:var(--accent);margin-top:12px;box-shadow:0 2px 5px #124c4315}
+#dropPick:hover .fileBtn{background:#086b64}
+.pasteCard{padding:22px;display:flex;flex-direction:column;gap:14px}
+.pasteCard kbd{border-radius:5px;border:1px solid #dce4ed;font:12px 'Segoe UI';padding:3px 7px;background:#f5f8fa;color:#5b6d7f}
+.pasteCard textarea,#paste{font:13px/1.75 Consolas,'Microsoft YaHei UI',monospace;padding:12px;background:#f8fafc;resize:vertical;tab-size:12;white-space:pre;color:#223b51}
+.pasteCard textarea{height:clamp(140px,18vh,210px)}.pasteCard textarea::placeholder{color:#8092a5}
+.how{padding:20px 24px 22px;margin:18px 0}.how svg{color:var(--accent)}
+.rawHints{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px}
+.rawHints div{display:grid;gap:5px;padding-left:24px;border-left:1px solid #e5ebf0}
+.rawHints div:first-child{border:none;padding-left:0}
+.rawHints strong{color:#0b706a;font-size:15px;font-weight:600}.rawHints span{color:#5c7287;font-size:13px}
+.welcomeLinks{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:20px 0}
+.awaiting{color:#73869a;text-align:center;padding:34px 6px;min-height:155px}
+.awaiting div{display:inline-block;background:#f0f4f6;color:#86a3b0;padding:11px;border-radius:12px;margin-bottom:10px}
+.awaiting b{display:block;font-weight:550;margin-bottom:6px;font-size:13px}
+.awaiting p{font-size:12px;line-height:1.8}
+.raw-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.raw-actions button{color:var(--accent);min-height:31px;background:#fbfefd;font-size:12.5px;padding:6px}
+.sideBottom #compareSelected{padding:4px 7px;gap:5px;background:var(--tint);color:var(--accent);font-size:12px}
+.countLabel{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#455d70;margin-right:9px}
+.countLabel select{padding:4px 6px;width:55px}
+.grid #widthMode{width:auto;font-size:12px;background:#fff;color:#385570;height:27px;padding:2px 4px}
+.rangeOptions{padding:0 20px 16px;color:#456074;font-size:13px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.spec button{overflow:hidden}.spec .cut{flex:1}
+#heading .sub{font-size:12px}
+#tabs{gap:14px}
+#home{white-space:nowrap}@media(max-width:1120px){#home{padding:6px}#home span{display:none}}
+@media(max-height:790px){#start{padding-top:22px;padding-bottom:14px}.intro-top{margin-bottom:20px}.pasteCard{padding:18px}.how{padding:16px 20px}.welcomeLinks{margin:13px 0}.rawHints{margin-top:10px}.spec button{padding:5px 0}.sideTop{padding:12px 14px}.listTitle{margin:10px 15px 7px}.sideBottom{gap:6px;padding:9px 14px}#chart{height:clamp(285px,40vh,320px)}}
+@media(max-width:1120px){#tabs{gap:5px;margin-left:0}#top{gap:5px}#top .brand{gap:5px}.rawCards{gap:12px}.pasteCard{padding:16px}.rawHints div{padding-left:15px}#start{padding-left:21px;padding-right:21px}#estimate{font-size:12px;gap:4px}.edHead{flex-wrap:wrap;gap:4px}.grid #widthMode{font-size:11px}.raw-actions{gap:5px}}
+@media(max-width:960px){#tabs button svg{display:none}.edHead .text{font-size:12px}#top .controls{gap:4px}}
+@media(max-width:820px){.intro-top p{font-size:13px}.waveMark{width:29%}.intro-top h1{font-size:24px}.pasteCard textarea{min-width:0;tab-size:9}.rawCards{grid-template-columns:repeat(2,minmax(0,1fr))}#start{padding:16px}.how{padding:15px}.rawHints div{padding:0 8px}.rawHints strong{font-size:13px}}
+@media(max-width:700px){#tabs{gap:3px}#tabs button{font-size:12px;padding:4px 2px}#top .brand strong,#top .brand svg,#save svg+span{display:none}#top .brand{display:none}.controls #help{display:none}.waveMark{display:none}.rawCards{display:flex;flex-direction:column}#dropPick{min-height:170px;gap:4px}#dropPick .fileGlyph{display:none}#dropPick strong{font-size:16px}#dropPick .fileBtn{margin-top:5px}.rawHints{grid-template-columns:1fr;gap:12px}.rawHints div{border:none;padding:0;display:flex;align-items:center;gap:14px}.welcomeLinks{gap:10px}.pasteCard textarea{height:131px}#estimate{font-size:12px;gap:3px}#heading .seg button{font-size:12px;padding:4px 6px}#run{font-size:12px;padding:6px 9px}#heading{gap:5px}.edHead{padding-bottom:7px}#tabs{overflow:auto}#tabs button{flex-shrink:0}#work{gap:9px}.intro-top{margin-bottom:16px}.edHead .grow{display:none}.edHead .tab{padding:10px 6px}}
+

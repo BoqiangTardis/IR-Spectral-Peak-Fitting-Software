@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRFit · 红外光谱拟合</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="analysis.css">
+<link rel="stylesheet" href="compare.css"><link rel="stylesheet" href="raw.css"><link rel="stylesheet" href="mapping.css">
+</head>
+<body>
+<header id="top">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#087f78"/><path fill="none" stroke="#87e1cd" stroke-width="2.1" d="M5 25 Q10 25 12 22 T20 16 C23 16 24 25 31 25"/><path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" d="M5 21 C11 21 11 9 15 9 S20 26 24 21 27 17 31 17"/></svg><strong>IRFit</strong></div>
+<button class="bare only" id="fold" title="收起或展开侧栏"></button>
+<button class="bare" id="home" title="返回首页，重新导入数据" aria-label="首页" disabled></button>
+<nav id="tabs"></nav><span class="grow"></span>
+<div class="controls"><button id="help" class="bare only" title="操作说明"></button>
+<button id="undo" class="bare only" title="撤销上一次修改 (Ctrl+Z)" disabled></button>
+<button id="save" title="保存包含数据、参数和区间的项目 (Ctrl+S)"></button>
+<button id="export" title="导出结果和图形"></button></div>
+</header>
+<div id="layout">
+<aside id="sidebar"></aside>
+<main id="main">
+<div id="start" hidden></div>
+<div id="work" hidden>
+<div id="heading"></div>
+<section class="panel" id="plotCard">
+<div id="plotTop"></div>
+<div id="chart"></div>
+<div id="readouts"></div>
+</section>
+<section class="panel" id="editor"></section>
+</div>
+<div id="compare" hidden></div><div id="analysis" hidden></div>
+<div id="points" hidden></div>
+</main></div>
+<div id="menu" hidden></div>
+<dialog id="dialog"><div id="inside"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="busy"><div><span class="spin"></span><span id="busyText">正在读取光谱…</span></div></div>
+<input id="picker" type="file" multiple accept=".xlsx,.csv,.txt,.tsv,.dat,.json,.irfit" hidden>
+<script src="icons.js"></script><script src="plots.js"></script><script src="analysis.js"></script><script src="compare.js"></script><script src="raw.js"></script><script src="mapping.js"></script><script src="parameters.js"></script><script src="app.js"></script>
+</body></html>

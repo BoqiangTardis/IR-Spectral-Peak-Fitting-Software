@@ -1,0 +1,123 @@
+#compare {
+  padding:18px 22px 26px;
+  height:100%;
+  overflow:auto;
+  --cmp-border:#e4ebf0;
+}
+.cmp-frame {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:15px;
+  max-width:1960px;
+  margin:auto;
+  container:compare / inline-size;
+}
+.cmp-title,.cmp-tools,.cmp-legend,.cmp-actions,.cmp-range,.cmp-tabletop,.cmp-note,.cmp-section {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:9px;
+}
+.cmp-title h2 {font-size:20px; font-weight:650; letter-spacing:-.3px}
+.cmp-title span,.cmp-note,.cmp-hint,.cmp-range {color:#61768b; font-size:12.5px}
+.cmp-title span {font-size:13px}
+.cmp-actions {gap:6px; margin-left:auto}
+.cmp-tools {padding:14px 17px; justify-content:space-between; gap:10px 18px; border-bottom:1px solid var(--cmp-border)}
+.cmp-tools input[type=number] {width:90px; color:#223b51; font-variant-numeric:tabular-nums}
+.cmp-tools .cmp-range button {padding:6px 9px}
+.cmp-section {gap:14px}
+.cmp-section select {min-height:33px}
+.cmp-range {gap:6px}
+.cmp-range label {margin-right:4px}
+.cmp-range form {display:contents}
+.cmp-legend {margin:9px 14px 0; gap:1px 6px; max-height:100px; overflow:auto}
+.cmp-legend button {border:0; background:none; color:#3b5066; min-height:27px; font-size:12.5px; padding:3px 7px}
+.cmp-legend button[aria-pressed=false] {text-decoration:line-through; color:#788799}
+.cmp-legend .cmp-line {width:18px; height:3px; flex:none; border-radius:2px; background:var(--cmp-color)}
+.cmp-legend button[aria-pressed=false] .cmp-line {background:#d3dce5}
+.cmp-legend .cut {max-width:170px}
+.cmp-legend button.cmp-restore {color:var(--accent)}
+.cmp-plot {
+  position:relative;
+  height:clamp(293px,43vh,580px);
+  user-select:none;
+  touch-action:pan-y;
+  overflow:hidden;
+}
+.cmp-plot svg {width:100%;height:100%}
+.cmp-plot .cmp-hover {
+  position:absolute;
+  pointer-events:none;
+  z-index:3;
+  padding:11px 13px;
+  background:#fffffff7;
+  box-shadow:0 4px 20px #132d4423;
+  border:1px solid #dfe7ec;
+  border-radius:9px;
+  min-width:185px;
+  max-width:min(268px,88%);
+  line-height:1.7;
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+}
+.cmp-hover div {display:flex; align-items:center; gap:7px}
+.cmp-hover b {font-weight:600}
+.cmp-hover hr {border:none; border-top:1px solid var(--cmp-border); margin:4px 0 5px}
+.cmp-hover small {font-size:11px; color:#65778b}
+.cmp-chip {width:9px; height:9px; display:inline-block; background:var(--cmp-color); border-radius:50%; flex:none}
+.cmp-empty {color:#536c80; text-align:center; padding:32px; line-height:1.8; font-size:13px}
+.cmp-plot .cmp-empty {display:grid;place-items:center;height:100%}
+.cmp-note {border-top:1px solid var(--cmp-border); background:#fbfcfd; padding:10px 18px; gap:6px 18px}
+.cmp-note .cmp-warning {color:#9b651b}
+.cmp-tabletop {padding:13px 18px 7px}
+.cmp-tabletop h3 {font-size:15px; font-weight:600}
+.cmp-tabletop label {font-size:13px; color:var(--muted)}
+.cmp-tabletop select {color:var(--ink)}
+.cmp-hint {padding:0 18px 12px; line-height:1.6}
+.cmp-scroll {overflow:auto; max-height:min(580px,60vh)}
+.cmp-data table {font-size:13px; border-collapse:separate; border-spacing:0; white-space:nowrap; width:100%}
+.cmp-data :is(th,td) {
+  border-top:1px solid var(--cmp-border);
+  text-align:right; 
+  padding:8px 13px;
+}
+.cmp-data th {color:#53677b;font-size:12.5px;background:#f7f9fc;position:sticky;top:0;z-index:1;font-weight:500}
+.cmp-data :is(th,td):first-child {position:sticky;left:0;padding-left:18px;text-align:left}
+.cmp-data th:first-child {z-index:2}
+.cmp-data td:first-child {background:white}
+.cmp-data tr:hover td {background:#eff8f7}
+.cmp-data table button {border:none;background:none;padding:0;min-height:24px;font-size:13px;color:#087f78}
+.cmp-data table button .cut {max-width:200px}
+.cmp-data table button:hover .cut {text-decoration:underline}
+@media (max-width:1330px) {
+  #compare {padding:16px}
+}
+@container compare (max-width:970px) {
+  .cmp-tools {padding:12px 14px; flex-direction:column; align-items:start}
+  .cmp-range {width:100%}
+  .cmp-range input {flex:1;max-width:126px;min-width:77px}
+  .cmp-tools :is(input[type=number],select) {height:32px}
+  .cmp-plot {height:320px}
+}
+@container compare (max-width:610px) {
+  .cmp-frame .cmp-title {gap:6px}
+  .cmp-title h2 {font-size:17px}
+  .cmp-title span {font-size:12px}
+  .cmp-title button {font-size:12px;gap:3px;padding:6px 8px}
+  .cmp-title svg,.cmp-range label {display:none}
+  .cmp-tools {padding:10px 12px; gap:8px}
+  .cmp-tools .seg button {font-size:12px; padding:5px 8px}
+  .cmp-tools input {font-size:12px}
+  .cmp-tools .cmp-range button {font-size:12px; padding:5px}
+  .cmp-tools .cmp-range input[type=number] {width:68px; min-width:62px; padding:4px}
+  .cmp-tools .cmp-range {gap:4px}
+  .cmp-legend {margin-left:6px;gap:0}
+  .cmp-legend .cut {max-width:125px}
+  .cmp-tabletop {padding:12px 12px 7px}
+  .cmp-hint,.cmp-note {padding-inline:12px}
+  .cmp-data table button .cut {max-width:113px}
+  .cmp-data :is(th,td):first-child {padding-left:10px}
+}
+@media (max-width:680px) {
+  #compare {padding:9px}
+}

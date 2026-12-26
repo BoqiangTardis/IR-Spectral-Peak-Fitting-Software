@@ -1,0 +1,22 @@
+/.venv/
+/.dev/
+/build/
+/dist/
+/IRFit.exe
+/library.txt
+/tests_local/
+*.spec
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local measurement files, saved projects, and reports.
+*.irfit
+*.xlsx
+*.xlsm
+*.csv
+!/docs/IRFit-demo.csv
+*.tsv
+*.dat
+~$*
